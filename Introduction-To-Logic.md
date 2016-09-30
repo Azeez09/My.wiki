@@ -126,7 +126,7 @@ _Logical Spreadsheets._ Logical spreadsheets generalize traditional spreadsheets
 
 _Law and Business._ The language of Logic can be used to encode regulations and business rules, and automated reasoning techniques can be used to analyze such regulations for inconsistency and overlap.
 
-
+#Study of Logic
 Although Logic is a single field of study, there is more than one logic in this field.here, we look at three different types of logic, each more sophisticated than the one before.
 
 
